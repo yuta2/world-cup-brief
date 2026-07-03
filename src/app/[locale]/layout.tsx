@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 import LocaleSwitcher from "@/components/LocaleSwitcher";
+import ThemeToggle from "@/components/ThemeToggle";
 import en from "@/../public/locales/en.json";
 import es from "@/../public/locales/es.json";
 import pt from "@/../public/locales/pt.json";
@@ -46,7 +47,8 @@ export default function RootLayout({
                 {t.navGroups}
               </Link>
             </div>
-            <div className="ml-auto">
+            <div className="ml-auto flex items-center gap-2">
+              <ThemeToggle />
               <LocaleSwitcher currentLocale={locale} />
             </div>
           </div>
