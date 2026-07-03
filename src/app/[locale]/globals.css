@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 215 40% 10%;
+  --foreground: 0 0% 100%;
+  --card: 215 30% 15%;
+  --border: 215 25% 25%;
+  --primary: 160 84% 45%;
+  --muted: 215 20% 40%;
+}
+
+body {
+  color: var(--foreground);
+  background: #0A1428;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for bracket overflow */
+::-webkit-scrollbar {
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.3);
+}
+
+/* Focus visible styles for a11y */
+*:focus-visible {
+  outline: 2px solid rgb(52, 211, 153);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

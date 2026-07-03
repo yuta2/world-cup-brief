@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "site": { "title": "World Cup 2026 Brief", "description": "Match briefs, predictions, lineups, and betting odds for the 2026 FIFA World Cup." },
+  "navHome": "Home",
+  "navGroups": "Groups",
+  "tabs": { "predictions": "Predictions", "lineups": "Lineups", "analysis": "Analysis", "news": "News", "odds": "Odds" },
+  "kickoff": "Kickoff",
+  "venue": "Venue",
+  "formLabels": { "home": "Home", "draw": "Draw", "away": "Away" },
+  "probChartTitle": "Win Probability",
+  "consensusTitle": "Market Consensus vs Agent",
+  "consensusLegend": "Market consensus bar · amber line = agent's pick",
+  "staleBadge": "⚠ Odds may be stale (oldest: $1h ago)",
+  "tableHeaders": { "bookmaker": "Bookmaker", "h": "H", "d": "D", "a": "A", "hPct": "H%", "dPct": "D%", "aPct": "A%" },
+  "injuries": { "out": "out", "doubtful": "doubtful", "suspended": "suspended", "returning": "returning" },
+  "stages": { "GROUP": "Group", "R32": "Round of 32", "R16": "Round of 16", "QF": "Quarter-final", "SF": "Semi-final", "F": "Final", "3P": "Third place" },
+  "loading": "Loading…",
+  "localeSwitcher": "Language"
+}

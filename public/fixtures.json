@@ -1,0 +1,427 @@
+{
+  "schema_version": "1",
+  "as_of": "2026-06-22T09:00:00Z",
+  "groups": {
+    "A": [
+      "CAN",
+      "MEX",
+      "POL",
+      "KSA"
+    ],
+    "B": [
+      "ARG",
+      "URU",
+      "KOR",
+      "NOR"
+    ],
+    "C": [
+      "FRA",
+      "USA",
+      "SEN",
+      "QAT"
+    ],
+    "D": [
+      "BRA",
+      "ENG",
+      "EGY",
+      "AUS"
+    ],
+    "E": [
+      "ESP",
+      "GER",
+      "JPN",
+      "CRC"
+    ],
+    "F": [
+      "POR",
+      "NED",
+      "COL",
+      "MAR"
+    ],
+    "G": [
+      "ITA",
+      "CRO",
+      "CHI",
+      "BFA"
+    ],
+    "H": [
+      "BEL",
+      "SRB",
+      "TUN",
+      "NZL"
+    ],
+    "I": [
+      "NGA",
+      "SUI",
+      "PER",
+      "PAN"
+    ],
+    "J": [
+      "CIV",
+      "AUT",
+      "IRN",
+      "IRQ"
+    ],
+    "K": [
+      "CMR",
+      "SWE",
+      "HON",
+      "UAE"
+    ],
+    "L": [
+      "GRE",
+      "DEN",
+      "ECU",
+      "JAM"
+    ]
+  },
+  "teams": {
+    "CAN": {
+      "name": "Canada",
+      "fifa_rank": 48,
+      "group": "A"
+    },
+    "MEX": {
+      "name": "Mexico",
+      "fifa_rank": 15,
+      "group": "A"
+    },
+    "POL": {
+      "name": "Poland",
+      "fifa_rank": 26,
+      "group": "A"
+    },
+    "KSA": {
+      "name": "Saudi Arabia",
+      "fifa_rank": 56,
+      "group": "A"
+    },
+    "ARG": {
+      "name": "Argentina",
+      "fifa_rank": 1,
+      "group": "B"
+    },
+    "URU": {
+      "name": "Uruguay",
+      "fifa_rank": 11,
+      "group": "B"
+    },
+    "KOR": {
+      "name": "South Korea",
+      "fifa_rank": 23,
+      "group": "B"
+    },
+    "NOR": {
+      "name": "Norway",
+      "fifa_rank": 44,
+      "group": "B"
+    },
+    "FRA": {
+      "name": "France",
+      "fifa_rank": 2,
+      "group": "C"
+    },
+    "USA": {
+      "name": "United States",
+      "fifa_rank": 13,
+      "group": "C"
+    },
+    "SEN": {
+      "name": "Senegal",
+      "fifa_rank": 20,
+      "group": "C"
+    },
+    "QAT": {
+      "name": "Qatar",
+      "fifa_rank": 58,
+      "group": "C"
+    },
+    "BRA": {
+      "name": "Brazil",
+      "fifa_rank": 5,
+      "group": "D"
+    },
+    "ENG": {
+      "name": "England",
+      "fifa_rank": 4,
+      "group": "D"
+    },
+    "EGY": {
+      "name": "Egypt",
+      "fifa_rank": 33,
+      "group": "D"
+    },
+    "AUS": {
+      "name": "Australia",
+      "fifa_rank": 29,
+      "group": "D"
+    },
+    "ESP": {
+      "name": "Spain",
+      "fifa_rank": 8,
+      "group": "E"
+    },
+    "GER": {
+      "name": "Germany",
+      "fifa_rank": 12,
+      "group": "E"
+    },
+    "JPN": {
+      "name": "Japan",
+      "fifa_rank": 18,
+      "group": "E"
+    },
+    "CRC": {
+      "name": "Costa Rica",
+      "fifa_rank": 39,
+      "group": "E"
+    },
+    "POR": {
+      "name": "Portugal",
+      "fifa_rank": 7,
+      "group": "F"
+    },
+    "NED": {
+      "name": "Netherlands",
+      "fifa_rank": 6,
+      "group": "F"
+    },
+    "COL": {
+      "name": "Colombia",
+      "fifa_rank": 14,
+      "group": "F"
+    },
+    "MAR": {
+      "name": "Morocco",
+      "fifa_rank": 22,
+      "group": "F"
+    },
+    "ITA": {
+      "name": "Italy",
+      "fifa_rank": 10,
+      "group": "G"
+    },
+    "CRO": {
+      "name": "Croatia",
+      "fifa_rank": 9,
+      "group": "G"
+    },
+    "CHI": {
+      "name": "Chile",
+      "fifa_rank": 32,
+      "group": "G"
+    },
+    "BFA": {
+      "name": "Burkina Faso",
+      "fifa_rank": 55,
+      "group": "G"
+    },
+    "BEL": {
+      "name": "Belgium",
+      "fifa_rank": 3,
+      "group": "H"
+    },
+    "SRB": {
+      "name": "Serbia",
+      "fifa_rank": 25,
+      "group": "H"
+    },
+    "TUN": {
+      "name": "Tunisia",
+      "fifa_rank": 31,
+      "group": "H"
+    },
+    "NZL": {
+      "name": "New Zealand",
+      "fifa_rank": 103,
+      "group": "H"
+    },
+    "NGA": {
+      "name": "Nigeria",
+      "fifa_rank": 30,
+      "group": "I"
+    },
+    "SUI": {
+      "name": "Switzerland",
+      "fifa_rank": 16,
+      "group": "I"
+    },
+    "PER": {
+      "name": "Peru",
+      "fifa_rank": 21,
+      "group": "I"
+    },
+    "PAN": {
+      "name": "Panama",
+      "fifa_rank": 61,
+      "group": "I"
+    },
+    "CIV": {
+      "name": "Ivory Coast",
+      "fifa_rank": 38,
+      "group": "J"
+    },
+    "AUT": {
+      "name": "Austria",
+      "fifa_rank": 28,
+      "group": "J"
+    },
+    "IRN": {
+      "name": "Iran",
+      "fifa_rank": 24,
+      "group": "J"
+    },
+    "IRQ": {
+      "name": "Iraq",
+      "fifa_rank": 68,
+      "group": "J"
+    },
+    "CMR": {
+      "name": "Cameroon",
+      "fifa_rank": 42,
+      "group": "K"
+    },
+    "SWE": {
+      "name": "Sweden",
+      "fifa_rank": 27,
+      "group": "K"
+    },
+    "HON": {
+      "name": "Honduras",
+      "fifa_rank": 76,
+      "group": "K"
+    },
+    "UAE": {
+      "name": "UAE",
+      "fifa_rank": 72,
+      "group": "K"
+    },
+    "DEN": {
+      "name": "Denmark",
+      "fifa_rank": 17,
+      "group": "L"
+    },
+    "ECU": {
+      "name": "Ecuador",
+      "fifa_rank": 35,
+      "group": "L"
+    },
+    "JAM": {
+      "name": "Jamaica",
+      "fifa_rank": 57,
+      "group": "L"
+    },
+    "GRE": {
+      "name": "Greece",
+      "fifa_rank": 51,
+      "group": "L"
+    }
+  },
+  "stages": {
+    "group": {
+      "count": 12,
+      "matches_per_group": 6,
+      "total": 72
+    },
+    "r32": {
+      "count": 16
+    },
+    "r16": {
+      "count": 8
+    },
+    "qf": {
+      "count": 4
+    },
+    "sf": {
+      "count": 2
+    },
+    "final": {
+      "count": 1
+    },
+    "third_place": {
+      "count": 1
+    }
+  },
+  "venues": [
+    {
+      "city": "Mexico City",
+      "stadium": "Estadio Azteca",
+      "capacity": 87523
+    },
+    {
+      "city": "New York/New Jersey",
+      "stadium": "MetLife Stadium",
+      "capacity": 82500
+    },
+    {
+      "city": "Dallas",
+      "stadium": "AT&T Stadium",
+      "capacity": 80000
+    },
+    {
+      "city": "Kansas City",
+      "stadium": "Arrowhead Stadium",
+      "capacity": 76416
+    },
+    {
+      "city": "Atlanta",
+      "stadium": "Mercedes-Benz Stadium",
+      "capacity": 71000
+    },
+    {
+      "city": "Houston",
+      "stadium": "NRG Stadium",
+      "capacity": 72220
+    },
+    {
+      "city": "Los Angeles",
+      "stadium": "SoFi Stadium",
+      "capacity": 70240
+    },
+    {
+      "city": "Philadelphia",
+      "stadium": "Lincoln Financial Field",
+      "capacity": 69876
+    },
+    {
+      "city": "Seattle",
+      "stadium": "Lumen Field",
+      "capacity": 69000
+    },
+    {
+      "city": "San Francisco",
+      "stadium": "Levi's Stadium",
+      "capacity": 68500
+    },
+    {
+      "city": "Boston",
+      "stadium": "Gillette Stadium",
+      "capacity": 65878
+    },
+    {
+      "city": "Miami",
+      "stadium": "Hard Rock Stadium",
+      "capacity": 65326
+    },
+    {
+      "city": "Vancouver",
+      "stadium": "BC Place",
+      "capacity": 54500
+    },
+    {
+      "city": "Toronto",
+      "stadium": "BMO Field",
+      "capacity": 45000
+    },
+    {
+      "city": "Monterrey",
+      "stadium": "Estadio BBVA",
+      "capacity": 53500
+    },
+    {
+      "city": "Guadalajara",
+      "stadium": "Estadio Akron",
+      "capacity": 49130
+    }
+  ]
+}

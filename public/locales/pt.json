@@ -1,0 +1,19 @@
+{
+  "lang": "pt",
+  "site": { "title": "Copa 2026 Resumo", "description": "Resumos, previsões, escalações e probabilidades da Copa do Mundo 2026." },
+  "navHome": "Início",
+  "navGroups": "Grupos",
+  "tabs": { "predictions": "Previsões", "lineups": "Escalações", "analysis": "Análise", "news": "Notícias", "odds": "Probabilidades" },
+  "kickoff": "Início",
+  "venue": "Estádio",
+  "formLabels": { "home": "Casa", "draw": "Empate", "away": "Fora" },
+  "probChartTitle": "Probabilidade de Vitória",
+  "consensusTitle": "Consenso do Mercado vs Agente",
+  "consensusLegend": "Barra de consenso do mercado · linha âmbar = palpite do agente",
+  "staleBadge": "⚠ Probabilidades podem estar desatualizadas (mais antigas: $1h)",
+  "tableHeaders": { "bookmaker": "Casa de Apostas", "h": "C", "d": "E", "a": "F", "hPct": "C%", "dPct": "E%", "aPct": "F%" },
+  "injuries": { "out": "lesionado", "doubtful": "dúvida", "suspended": "suspenso", "returning": "retorno" },
+  "stages": { "GROUP": "Grupo", "R32": "16 avos", "R16": "Oitavas", "QF": "Quartas", "SF": "Semifinal", "F": "Final", "3P": "Terceiro lugar" },
+  "loading": "Carregando…",
+  "localeSwitcher": "Idioma"
+}

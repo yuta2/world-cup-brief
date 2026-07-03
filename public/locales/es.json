@@ -1,0 +1,19 @@
+{
+  "lang": "es",
+  "site": { "title": "Mundial 2026 Breve", "description": "Resúmenes, predicciones, alineaciones y cuotas para el Mundial 2026." },
+  "navHome": "Inicio",
+  "navGroups": "Grupos",
+  "tabs": { "predictions": "Predicciones", "lineups": "Alineaciones", "analysis": "Análisis", "news": "Noticias", "odds": "Cuotas" },
+  "kickoff": "Inicio",
+  "venue": "Estadio",
+  "formLabels": { "home": "Local", "draw": "Empate", "away": "Visitante" },
+  "probChartTitle": "Probabilidad de Victoria",
+  "consensusTitle": "Consenso del Mercado vs Agente",
+  "consensusLegend": "Barra de consenso del mercado · línea ámbar = predicción del agente",
+  "staleBadge": "⚠ Las cuotas pueden estar desactualizadas (más antiguas: $1h)",
+  "tableHeaders": { "bookmaker": "Casa de Apuestas", "h": "L", "d": "E", "a": "V", "hPct": "L%", "dPct": "E%", "aPct": "V%" },
+  "injuries": { "out": "lesionado", "doubtful": "duda", "suspended": "suspendido", "returning": "regreso" },
+  "stages": { "GROUP": "Grupo", "R32": "Dieciseisavos", "R16": "Octavos", "QF": "Cuartos", "SF": "Semifinal", "F": "Final", "3P": "Tercer puesto" },
+  "loading": "Cargando…",
+  "localeSwitcher": "Idioma"
+}
